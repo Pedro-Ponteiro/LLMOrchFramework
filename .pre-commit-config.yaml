@@ -1,0 +1,50 @@
+# Local hooks use the exact tool versions resolved in uv.lock.
+default_install_hook_types: [pre-commit, commit-msg]
+default_stages: [pre-commit]
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff lint
+        entry: uv run --locked ruff check
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: Ruff format check
+        entry: uv run --locked ruff format --check
+        language: system
+        types: [python]
+      - id: check-yaml
+        name: Check YAML
+        entry: uv run --locked check-yaml
+        language: system
+        types: [yaml]
+      - id: check-json
+        name: Check JSON
+        entry: uv run --locked check-json
+        language: system
+        types: [json]
+      - id: check-toml
+        name: Check TOML
+        entry: uv run --locked check-toml
+        language: system
+        types: [toml]
+      - id: detect-private-key
+        name: Detect private keys
+        entry: uv run --locked detect-private-key
+        language: system
+        types: [text]
+      - id: check-added-large-files
+        name: Check large files
+        entry: uv run --locked check-added-large-files --enforce-all
+        language: system
+      - id: check-merge-conflict
+        name: Check merge conflicts
+        entry: uv run --locked check-merge-conflict --assume-in-merge
+        language: system
+        types: [text]
+      - id: commitizen
+        name: Conventional Commit message
+        entry: uv run --locked cz check --commit-msg-file
+        language: system
+        stages: [commit-msg]
