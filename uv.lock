@@ -326,6 +326,31 @@ wheels = [
 ]
 
 [[package]]
+name = "llmorchframework"
+version = "0.1.0"
+source = { virtual = "." }
+
+[package.dev-dependencies]
+dev = [
+    { name = "commitizen" },
+    { name = "pip-audit" },
+    { name = "pre-commit" },
+    { name = "pre-commit-hooks" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "commitizen", specifier = ">=4,<5" },
+    { name = "pip-audit", specifier = ">=2,<3" },
+    { name = "pre-commit", specifier = ">=4,<5" },
+    { name = "pre-commit-hooks", specifier = ">=5,<7" },
+    { name = "ruff", specifier = ">=0.11,<1" },
+]
+
+[[package]]
 name = "markdown-it-py"
 version = "4.4.0"
 source = { registry = "https://pypi.org/simple" }
@@ -707,31 +732,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/b3/c8/49f28623dd01ac964e3410155d73a4c08fc425aa8597343e23e003a76284/python_discovery-1.9.14.tar.gz", hash = "sha256:fe8ef14fa0cf529ff55f3a97b3b7bb271b736195cc51446fb1ba293be46d0062", size = 157500, upload-time = "2026-12-15T00:14:52.261Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/35/c3/beb6bc72b975da2463e170ec11d4a41e91eaf1e13f6229675224b0059fa0/python_discovery-1.9.14-py3-none-any.whl", hash = "sha256:371c2c51ee56565568e6fbd4e969284bac43229faedf22a1dfe307aa6cf2e52e", size = 101476, upload-time = "2026-12-15T00:14:51.061Z" },
-]
-
-[[package]]
-name = "python-project-template"
-version = "0.1.0"
-source = { virtual = "." }
-
-[package.dev-dependencies]
-dev = [
-    { name = "commitizen" },
-    { name = "pip-audit" },
-    { name = "pre-commit" },
-    { name = "pre-commit-hooks" },
-    { name = "ruff" },
-]
-
-[package.metadata]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "commitizen", specifier = ">=4,<5" },
-    { name = "pip-audit", specifier = ">=2,<3" },
-    { name = "pre-commit", specifier = ">=4,<5" },
-    { name = "pre-commit-hooks", specifier = ">=5,<7" },
-    { name = "ruff", specifier = ">=0.11,<1" },
 ]
 
 [[package]]

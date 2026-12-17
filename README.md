@@ -1,28 +1,18 @@
-# Python Project Template
+# LLMOrchFramework
 
-A minimal, reusable Python project starter based on CI_CodeQuality.
-Each generated repository owns its quality rules and GitHub Actions workflow,
-so it can add domain-specific tests without depending on the template.
+LLMOrchFramework project.
 
-## Start a project
+## Setup
 
-1. Select **Use this template** on GitHub and clone your new repository.
-2. Install Git, PowerShell 5.1+ and [uv](https://docs.astral.sh/uv/getting-started/installation/).
-3. Run the initializer from the clone:
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run:
 
 ```powershell
-.\ci-scripts\Initialize-PythonProject.ps1
+uv sync --locked
+uv run --locked pre-commit install
 ```
 
-It derives the project name from the Git remote, customizes metadata, locks and
-installs dependencies, installs hooks, validates the project and creates a
-local Conventional Commit. Optional VS Code settings come from a separate
-repository. Use `-SkipVSCode` when you do not need them or cannot clone the
-private profile repository. No push is performed.
-
-See [initialization and CI helpers](ci-scripts/README.md) for all parameters,
-including `-WhatIf` and `-NoCommit`. Replace `app.py` and its example tests
-with your project's implementation.
+Optional local editor setup: rerun the initializer on a clean worktree.
+See `ci-scripts/README.md` for details.
 
 ## Development
 
